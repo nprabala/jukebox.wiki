@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 It's nice to listen to songs with friends, but it's difficult to make sure that everyone is satisfied by the choice of music. People have very different tastes that are often irreconcilable. It's also really inconvenient to constantly ask what people want to listen to (especially when people refuse to make a decision about it!)
 
